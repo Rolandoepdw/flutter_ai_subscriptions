@@ -4,6 +4,8 @@
 [![Tests](https://github.com/Rolandoepdw/flutter_ai_subscriptions/actions/workflows/tests.yml/badge.svg)](https://github.com/Rolandoepdw/flutter_ai_subscriptions/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
+![Flutter AI Subscriptions](docs/cover.jpg)
+
 A professional AI key management and rotation engine for Flutter. Handle multiple AI providers (OpenAI, Google, Anthropic, etc.), manage key pools, and implement automatic cool-down periods for exhausted keys with ease.
 
 ## Features
